@@ -1,0 +1,34 @@
+# Watchlist de activos líquidos para reporte semanal de Swing Trading
+# binance_symbol: par spot público en Binance (sin API key)
+# defillama_slug: identificador en DefiLlama emissions (null si no aplica / sin unlocks relevantes)
+assets:
+  - symbol: BTCUSDT
+    name: Bitcoin
+    defillama_slug: null
+  - symbol: ETHUSDT
+    name: Ethereum
+    defillama_slug: null
+  - symbol: SOLUSDT
+    name: Solana
+    defillama_slug: solana
+  - symbol: BNBUSDT
+    name: BNB
+    defillama_slug: null
+  - symbol: XRPUSDT
+    name: XRP
+    defillama_slug: ripple
+  - symbol: LINKUSDT
+    name: Chainlink
+    defillama_slug: chainlink
+  - symbol: NEARUSDT
+    name: NEAR Protocol
+    defillama_slug: near
+  - symbol: SUIUSDT
+    name: Sui
+    defillama_slug: sui
+  - symbol: UNIUSDT
+    name: Uniswap
+    defillama_slug: uniswap
+  - symbol: DOGEUSDT
+    name: Dogecoin
+    defillama_slug: null
